@@ -40,11 +40,16 @@ export default function HeroSection() {
         <CountdownTimer />
       </div>
 
-      <img
-        src={Heroimage}
-        alt="People giving gifts"
-        className="w-full object-cover rounded-b-[2.9rem] shadow-lg mt-10 md:mt-0 md:ml-10 max-w-md"
-      />
+      <div className="w-full md:w-auto md:ml-10 md:-mt-16 flex justify-center md:justify-end hero-image">
+        <div className="overflow-hidden rounded-b-[2.9rem] shadow-lg w-full max-w-md mx-auto min-h-[220px] sm:min-h-[320px] md:min-h-[520px]">
+          <img
+            src={Heroimage}
+            alt="People giving gifts"
+            className="w-full h-full object-cover block"
+            loading="lazy"
+          />
+        </div>
+      </div>
     </section>
   );
 }

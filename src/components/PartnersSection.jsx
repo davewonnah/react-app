@@ -11,7 +11,7 @@ export default function PartnersSection() {
         <img
           src={foundationImage}
           alt="Children smiling"
-          className="w-full object-cover"
+          className="w-full h-full object-cover"
         />
       </div>
     </section>
