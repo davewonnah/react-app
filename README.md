@@ -14,3 +14,37 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+## Getting started
+
+Prerequisites:
+- Node.js (LTS, e.g. 18+)
+- Git
+- (Optional) yarn or pnpm
+
+Clone and run locally:
+
+```powershell
+# clone repo (replace with your repo URL)
+git clone https://github.com/<YOUR_USERNAME>/<REPO_NAME>.git
+cd react-app
+
+# install dependencies (use npm / yarn / pnpm)
+npm install
+# or
+# yarn
+# or
+# pnpm install
+
+# start dev server (Vite)
+npm run dev
+# build for production
+npm run build
+# preview production build locally
+npm run preview
+```
+
+Notes:
+- If the project uses environment variables, copy `.env.example` to `.env` and update values before running.
+- If you see Tailwind/CSS issues, restart the dev server after changing tailwind.config.js.
+- For Windows PowerShell run the commands above in the project folder (e.g., open VS Code terminal).
