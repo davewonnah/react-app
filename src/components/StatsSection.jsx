@@ -1,25 +1,27 @@
-import React from "react";
+import React from 'react';
 
-// ...existing code...
-export default function StatsSection() {
-  const stats = [
-    { label: "AMOUNT RAISED", value: "2.21K" },
-    { label: "AVAILABLE CAUSES", value: "2.21K" },
-    { label: "DONORS", value: "2.21K" },
-  ];
+const StatsSection = () => (
+  <div className="bg-gradient-to-r from-blue-900 via-blue-800 to-teal-700">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div className="grid grid-cols-3 gap-8">
+        {[
+          { title: 'Amount Raised', value: '2.21K' },
+          { title: 'Available Causes', value: '2.21K' },
+          { title: 'Donors', value: '2.21K' },
+        ].map((stat, i) => (
+          <div
+            key={i}
+            className={`text-center ${i < 2 ? 'border-r border-blue-600' : ''}`}
+          >
+            <div className="text-sm text-blue-200 uppercase tracking-wider mb-2">
+              {stat.title}
+            </div>
+            <div className="text-5xl font-bold text-white">{stat.value}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+);
 
-  return (
-    <section className="bg-gradient-to-r from-blue-800 to-blue-700 text-white py-10 flex justify-around">
-      {stats.map((stat, i) => (
-        <div
-          key={stat.label}
-          // only add the border classes for the first two items
-          className={`${i > 0 ? "border-s-4 border-white" : ""} text-center px-6`}
-        >
-          <p className="text-sm mt-1">{stat.label}</p>
-          <p className="text-3xl font-bold">{stat.value}</p>
-        </div>
-      ))}
-    </section>
-  );
-}
+export default StatsSection;

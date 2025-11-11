@@ -5,7 +5,11 @@ export default {
     "./src/**/*.{js,jsx,ts,tsx,html}"
   ],
   theme: {
-    extend: {},
+    extend: {
+      colors: {
+        'regal-blue': '#111111ff',
+      },
+    },
   },
   plugins: [],
 }
