@@ -6,7 +6,7 @@ const Header = () => {
   return (
     <>
       {/* Navigation */}
-      <nav className="bg-white shadow-lg shadow-black/50">
+      <nav className="bg-white shadow-md">
         <div className="max-w-7xl mx-auto  sm:px-3 lg:px-4">
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center gap-2">
@@ -21,7 +21,7 @@ const Header = () => {
             </div>
 
             <div className="flex items-center gap-6">
-              <button className="flex items-center gap-1 text-gray-700 hover:text-gray-900 font-bold">
+              <button className="flex items-center gap-1 text-[#686868] hover:text-gray-900 font-bold">
                 <span>
                   <span className="relative inline-block">
                     <img
@@ -34,15 +34,15 @@ const Header = () => {
                   beria Giving</span>
                 <ChevronDown />
               </button>
-              <button className="flex items-center gap-1 text-gray-700 hover:text-gray-900 font-bold">
+              <button className="flex items-center gap-1 text-[#686868] hover:text-gray-900 font-bold">
                 <span>Donate</span>
                 <ChevronDown />
               </button>
-              <button className="flex items-center gap-1 text-gray-700 hover:text-gray-900 font-bold">
+              <button className="flex items-center gap-1 text-[#686868] hover:text-gray-900 font-bold">
                 <span>About</span>
                 <ChevronDown />
               </button>
-              <button className="bg-red-600 text-white px-6 py-2 rounded-full font-medium hover:bg-red-700 transition">
+              <button className="bg-[#d30723] text-white px-6 py-2 rounded-full font-medium hover:bg-red-700 transition">
                 Start Raising Money
               </button>
               <button className="border border-gray-300 text-gray-700 px-6 py-2 rounded-full font-medium hover:bg-gray-50 transition flex items-center gap-2">
