@@ -1,6 +1,7 @@
 import React from 'react';
 import CountdownTimer from './CountdownTimer';
 import OrangeLogo from '../assets/images/logo/Orange.jpg';
+import HeroImage from '../assets/images/hero/hero-image.jpg';
 import DonateButtons from './DonateButtons';
 
 const HeroSection = ({ timeLeft }) => (
@@ -14,12 +15,12 @@ const HeroSection = ({ timeLeft }) => (
     </div>
 
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-      <div className="grid md:grid-cols-2 gap-12 items-center">
+      <div className="grid md:grid-cols-2 gap-10 items-center">
         {/* Left Side */}
         <div>
-          <h1 className="text-6xl font-bold text-gray-800 leading-tight mb-4">
-            THIS DECEMBER,<br />
-            GIVE WITH <span className="text-red-600">PURPOSE</span>
+          <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-600 mb-6 leading-tight">
+            THIS DECEMBER<br/>
+            GIVE WITH <span className="text-red-600 border-r-4 border-red-600 pr-3 ml-2">PURPOSE</span>
           </h1>
 
           <p className="text-gray-600 text-lg mb-8">
@@ -28,16 +29,12 @@ const HeroSection = ({ timeLeft }) => (
           </p>
 
           <DonateButtons />
-
-          <div className="space-y-2 mb-8">
-            <p className="text-xs text-gray-500">
+          <div className="flex gap-6 mb-6 top-0">
+            <p className="text-xs text-gray-500 bg-gray-100 p-4 rounded shadow-lg">
               <span className="font-semibold">PLEASE NOTE:</span> Upon hover, red buttons should have a darker shade of red instead of the green
             </p>
-            <p className="text-xs text-gray-500">
+            <p className="text-xs text-gray-500 bg-gray-100 p-4 rounded shadow-lg">
               <span className="font-semibold">PLEASE NOTE:</span> Upon hover, invert the colors (background takes text colors)
-            </p>
-            <p className="text-xs text-gray-500">
-              color code: <span className="font-mono">#B00021</span>
             </p>
           </div>
 
@@ -53,15 +50,31 @@ const HeroSection = ({ timeLeft }) => (
         </div>
 
         {/* Right Side */}
-        {/* <div className="absolute">
-          <div className="absolute bottom-0 w-full bg-blue-500 text-white p-4 text-center">
-            <div className="aspect-square bg-gradient-to-br from-red-600 to-red-700 flex items-center justify-center">
-              <div className="text-center text-white p-12">
-                <div className="text-3xl font-bold mb-4">[Hero Image]</div>
-              </div>
-            </div>
-          </div>
-        </div> */}
+        <div className="absolute top-10 left-0 right-0 w-80 bg-gray-100 p-4 rounded shadow-lg">
+          <p className="text-xs text-gray-500">
+              <span className="font-semibold">PLEASE NOTE:</span> Upon hover, red buttons should have a darker shade of red instead of the green
+          </p>
+        </div>
+        <div
+          className="
+            absolute top-0 right-12 
+            w-[380px] h-[600px] 
+            overflow-hidden 
+            shadow-[0_10px_40px_rgba(0,0,0,0.25)] 
+            border-x-4 border-b-4 border-[#65a2a2]
+            bg-white/10 backdrop-blur-sm 
+          "
+          style={{
+            borderBottomLeftRadius: '50%',
+            borderBottomRightRadius: '50%',
+          }}
+        >
+          <img
+            src={HeroImage}
+            alt="Hero"
+            className="w-full h-full object-cover"
+          />
+        </div>
       </div>
     </div>
   </div>
